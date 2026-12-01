@@ -99,6 +99,7 @@
 
   networking.firewall = {
     allowedUDPPorts = [ 51820 ]; # Native WireGuard UDP Port
+    allowedTCPPorts = [ 25565 ]; # Minecraft Java Server
   };
 
   # =========================================================================
@@ -117,7 +118,7 @@
     git
     htop
     pciutils
-    zrok
+    zrok2
 
     # Gaming & Compatibility Launchers
     heroic
